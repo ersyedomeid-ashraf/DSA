@@ -388,3 +388,44 @@ def func(i, n):
 
 
 func(29, 64)
+
+
+"""
+Write a program to check whether an array is sorted in ascending order or not.
+"""
+
+nums = [12, 23, 34, 45, 56, 67, 78, 89, 90, 100]
+
+
+def isSorted(nums):
+
+    n = len(nums)
+
+    for i in range(0, n - 1):
+        if nums[i] > nums[i + 1]:
+            return False
+
+    return True
+
+
+print(isSorted(nums))
+
+
+# Or
+
+
+nums = [45, 32, 34, 11, 45, 76, 99, 65, 78, 89, 21, 14, 36, 88]
+
+
+def isSorted(nums):
+
+    n = len(nums)
+
+    for i in range(0, n - 1):
+        if nums[i] > nums[i + 1]:
+            return False
+
+    return True
+
+
+print(isSorted(nums))
