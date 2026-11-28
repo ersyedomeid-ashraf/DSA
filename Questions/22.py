@@ -372,3 +372,19 @@ def func(x, n):
 
 
 func(28, 42)
+
+
+"""
+WAP to print numbers from 29 to 64 using recursion with parameters.
+"""
+
+
+def func(i, n):
+    if i > n:
+        return
+
+    print(i)
+    func(i + 1, n)
+
+
+func(29, 64)
