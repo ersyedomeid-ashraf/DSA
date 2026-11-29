@@ -429,3 +429,29 @@ def isSorted(nums):
 
 
 print(isSorted(nums))
+
+
+"""
+Write a program to sort a list in ascending order using Selection Sort.
+
+"""
+
+
+def selection_sort(nums):
+    n = len(nums)
+
+    for i in range(0, n):
+        mini_index = i
+
+        for j in range(i + 1, n):
+            if nums[j] < nums[mini_index]:
+                mini_index = j
+
+        nums[i], nums[mini_index] = nums[mini_index], nums[i]
+
+
+nums = [23, 12, 45, 54, 66, 99, 90, 87, 21, 34, 55]
+
+selection_sort(nums)
+
+print(nums)
