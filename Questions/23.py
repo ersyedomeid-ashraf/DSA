@@ -18,3 +18,21 @@ for k, v in freq.items():
     if v == 0:
 
         print(k)
+
+
+# Another one
+nums = [1, 4, 3, 6, 7, 9, 0, 8, 5]
+
+n = len(nums)
+freq = {}
+
+for i in range(0, n + 1):
+    freq[i] = 0
+
+for num in nums:
+    freq[num] = 1
+
+for k, v in freq.items():
+    if v == 0:
+
+        print(k)
