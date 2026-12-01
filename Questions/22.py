@@ -476,3 +476,25 @@ for i in range(1, n):
     names[j + 1] = key
 
 print(names)
+
+
+"""
+Write a program to find the missing number in an array containing n distinct numbers from the range 0 to n.
+Use a Frequency Map to identify the missing number.
+"""
+
+nums = [5, 8, 1, 2, 3, 12, 11, 10, 7, 4]
+
+n = len(nums)
+freq = {}
+
+for i in range(0, n + 1):
+    freq[i] = 0
+
+for num in nums:
+    freq[num] = 1
+
+for k, v in freq.items():
+    if v == 0:
+
+        print(k)
