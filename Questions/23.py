@@ -53,3 +53,19 @@ array_sum = sum(nums)
 missing = total - array_sum
 
 print(missing)
+
+
+# Another one
+
+
+nums = [1, 2, 4, 5, 6, 7, 8, 9, 10]
+
+n = len(nums)
+
+total = (n + 1) * (n + 2) // 2
+
+array_sum = sum(nums)
+
+missing = total - array_sum
+
+print(missing)
