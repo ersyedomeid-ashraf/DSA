@@ -36,3 +36,20 @@ for k, v in freq.items():
     if v == 0:
 
         print(k)
+
+
+"""
+Write a program to find the missing number in an array using the Optimal Approach.
+"""
+
+nums = [9, 6, 4, 2, 3, 5, 7, 0, 1]
+
+n = len(nums)
+
+total = n * (n + 1) // 2
+
+array_sum = sum(nums)
+
+missing = total - array_sum
+
+print(missing)
