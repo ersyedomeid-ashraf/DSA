@@ -536,3 +536,21 @@ array_sum = sum(nums)
 missing = total - array_sum
 
 print(missing)
+
+
+"""
+Write a program to find the missing number in an array using the Optimal Approach.
+"""
+
+
+nums = [1, 2, 3, 4, 5, 7, 8, 9, 10]
+
+n = len(nums)
+
+total = (n + 1) * (n + 2) // 2
+
+array_sum = sum(nums)
+
+missing = total - array_sum
+
+print(missing)
