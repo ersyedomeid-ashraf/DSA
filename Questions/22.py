@@ -594,3 +594,20 @@ for num in nums:
 for k, v in freq.items():
     if v == 0:
         print(k)
+
+
+"""
+WAP to find the missing number in an array using the Optimal Approach.
+"""
+
+nums = [11, 12, 13, 15, 16, 17, 18, 19, 20]
+
+n = len(nums)
+
+total = (n + 1) * (11 + 20) // 2
+
+array_sum = sum(nums)
+
+missing = total - array_sum
+
+print(missing)
