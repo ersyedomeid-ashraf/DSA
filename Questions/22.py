@@ -611,3 +611,20 @@ array_sum = sum(nums)
 missing = total - array_sum
 
 print(missing)
+
+
+"""
+WAP to find the missing number in an array using the Optimal Approach.
+"""
+
+nums = [20, 21, 22, 24, 25, 26, 27, 28, 29, 30]
+
+n = len(nums)
+
+total = (n + 1) * (20 + 30) // 2
+
+array_sum = sum(nums)
+
+missing = total - array_sum
+
+print(missing)
