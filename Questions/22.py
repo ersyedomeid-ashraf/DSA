@@ -628,3 +628,26 @@ array_sum = sum(nums)
 missing = total - array_sum
 
 print(missing)
+
+
+"""
+Write a program to find the maximum consecutive ones in an array.
+"""
+
+nums = [3, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 0, 0, 3, 3, 0, 3, 3, 3, 1, 1, 1, 3]
+
+count = 0
+max_count = 0
+
+for i in range(0, len(nums)):
+
+    if nums[i] == 3:
+        count += 1
+
+    else:
+        max_count = max(max_count, count)
+        count = 0
+
+max_count = max(max_count, count)
+
+print(max_count)
