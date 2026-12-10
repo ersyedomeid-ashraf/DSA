@@ -32,3 +32,22 @@ for i in range(0, n - 1):
     for j in range(i + 1, n):
         if nums[i] + nums[j] == target:
             print([i, j])
+
+
+"""
+Write a program to solve the Two Sum problem using Brute Force.
+"""
+
+# Brute Approach Solution
+
+nums = [8, 3, 12, 7, 5, 14, 6, 9]
+
+n = 8
+target = 17
+
+for i in range(0, n - 1):
+
+    for j in range(i + 1, n):
+
+        if nums[i] + nums[j] == target:
+            print([i, j])
