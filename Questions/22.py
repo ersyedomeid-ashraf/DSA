@@ -675,3 +675,22 @@ for i in range(0, len(nums)):
 max_count = max(max_count, count)
 
 print(max_count)
+
+
+"""
+Write a program to solve the Two Sum problem using Brute Force.
+"""
+
+# Brute Approach Solution
+
+nums = [11, 4, 16, 8, 13, 7, 2, 19]
+
+n = 8
+target = 20
+
+for i in range(0, n - 1):
+
+    for j in range(i + 1, n):
+
+        if nums[i] + nums[j] == target:
+            print([i, j])
