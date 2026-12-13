@@ -733,3 +733,23 @@ for i in range(0, n):
         print([hash_map[remaining], i])
 
     hash_map[nums[i]] = i
+
+
+"""
+Write a program to solve the Two Sum problem using Optimal Approach.
+"""
+
+nums = [16, 5, 12, 7, 3, 14, 9, 2]
+
+target = 19
+n = len(nums)
+hash_map = {}
+
+for i in range(0, n):
+
+    remaining = target - nums[i]
+
+    if remaining in hash_map:
+        print([hash_map[remaining], i])
+
+    hash_map[nums[i]] = i
