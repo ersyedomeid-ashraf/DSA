@@ -773,3 +773,24 @@ for i in range(0, n):
         print([hash_map[remaining], i])
 
     hash_map[nums[i]] = i
+
+
+"""
+Write a program to find the maximum subarray sum using Brute Force.
+"""
+
+nums = [-5, -2, -8, -1, -3]
+
+n = len(nums)
+maximum = float("-inf")
+
+for i in range(0, n):
+    total = 0
+
+    for j in range(i, n):
+        total = total + nums[j]
+
+        if total > maximum:
+            maximum = total
+
+print(maximum)
