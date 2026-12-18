@@ -815,3 +815,25 @@ for i in range(0, n):
             maximum = total
 
 print(maximum)
+
+
+"""
+Write a program to find the maximum subarray sum using Optimal Approach.
+"""
+
+nums = [6, -4, 3, 5, -2, 4, -7, 2]
+
+n = len(nums)
+maximum = float("-inf")
+total = 0
+
+for i in range(0, n):
+    total = total + nums[i]
+
+    if total > maximum:
+        maximum = total
+
+    if total < 0:
+        total = 0
+
+print(maximum)
