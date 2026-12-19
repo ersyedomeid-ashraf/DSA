@@ -881,3 +881,24 @@ for i in range(0, n):
         total = 0
 
 print(maximum)
+
+
+"""
+Write a program to find the maximum subarray sum using Brute Force.
+"""
+
+nums = [25, -8, 15, -4, 12, -6, 9, -10]
+
+n = len(nums)
+maximum = float("-inf")
+
+for i in range(0, n):
+    total = 0
+
+    for j in range(i, n):
+        total = total + nums[j]
+
+        if total > maximum:
+            maximum = total
+
+print(maximum)
