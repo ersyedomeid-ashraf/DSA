@@ -902,3 +902,24 @@ for i in range(0, n):
             maximum = total
 
 print(maximum)
+
+
+"""
+Write a program to find the maximum profit by buying and selling a stock using Brute Force.
+"""
+
+prices = [100, 55, 30, 45, 90, 20, 105]
+
+n = len(prices)
+max_profit = 0
+
+for i in range(0, n):
+
+    for j in range(i + 1, n):
+
+        if prices[j] > prices[i]:
+
+            p = prices[j] - prices[i]
+            max_profit = max(max_profit, p)
+
+print(max_profit)
