@@ -92,3 +92,29 @@ for i in range(0, len(nums) // 2):
     nums[(2 * i) + 1] = neg[i]
 
 print(nums)
+
+
+"""
+Write a program to rearrange array elements alternately by positive and negative signs.
+"""
+
+# Optimal Approach
+
+nums = [5, 10, -3, -1, -10, 6]
+
+n = len(nums)
+result = [0] * n
+
+posIndex, negIndex = 0, 1
+
+for i in range(0, n):
+    if nums[i] >= 0:
+
+        result[posIndex] = nums[i]
+        posIndex += 2
+
+    else:
+        result[negIndex] = nums[i]
+        negIndex += 2
+
+print(result)
