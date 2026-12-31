@@ -118,3 +118,29 @@ for i in range(0, n):
         negIndex += 2
 
 print(result)
+
+
+"""
+WAP to rearrange array elements alternately by positive and negative signs.
+"""
+
+# Optimal Approach
+
+nums = [85, -42, -16, 73, 29, -58]
+
+n = len(nums)
+result = [0] * n
+
+posIndex, negIndex = 0, 1
+
+for i in range(0, n):
+    if nums[i] >= 0:
+        result[posIndex] = nums[i]
+
+        posIndex += 2
+
+    else:
+        result[negIndex] = nums[i]
+        negIndex += 2
+
+print(result)
